@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "forceConsistentCasingInFileNames": true,
+    "lib": ["es2020", "dom"],
+    "module": "commonjs",
+    "strict": true,
+    "types": [],
+    "noEmit": true,
+    "paths": {
+      "navigation-stack-react": ["."],
+      "react": ["../node_modules/@types/react"]
+    }
+  }
+}
